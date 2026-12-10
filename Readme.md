@@ -70,5 +70,4 @@ main.py: The business logic file containing service definitions, pricing arrays,
 requirements.txt: List of Python dependencies.
 
 lord-krishna-boutique/templates/: Folder containing HTML templates (like index.html).
-
 lord-krishna-boutique/static/: Folder containing static assets (CSS, JS, images).
