@@ -3,6 +3,7 @@ Lord Krishna Boutique - Booking System
 A Flask-based web application for managing customer booking requests for boutique services. The application allows users to select a service (e.g., Suit Stitching, Bridal Wear), choose a preferred date, and submit a booking request, which is securely saved to a MySQL database.
 
 Features
+
 Service Selection: Customers can choose from various predefined services (Suit Stitching, Lehenga Stitching, Bridal Wear, etc.).
 
 Dynamic Pricing: Calculates estimated prices based on the selected service.
@@ -70,4 +71,5 @@ main.py: The business logic file containing service definitions, pricing arrays,
 requirements.txt: List of Python dependencies.
 
 lord-krishna-boutique/templates/: Folder containing HTML templates (like index.html).
+
 lord-krishna-boutique/static/: Folder containing static assets (CSS, JS, images).
